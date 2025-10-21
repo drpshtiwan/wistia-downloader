@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Node / package managers
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build artifacts / bundles
+dist/
+build/
+*.zip
+*.crx
+
+# Env and secrets
+.env
+.env.*
+
+# Coverage / cache
+coverage/
+.cache/
+.parcel-cache/
+
+# Editors / IDEs
+.vscode/
+.idea/
+
+
