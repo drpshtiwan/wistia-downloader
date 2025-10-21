@@ -2,6 +2,10 @@
 
 A minimal MV3 Chrome extension that detects Wistia embed metadata requests and logs the original asset URL, plus adds a floating button to save the original video as video.mp4 via the browser downloads API.
 
+## Download
+
+![Download button](./dowbload.png)
+
 ## Features
 
 - Logs the original asset when a Wistia video loads:
@@ -29,9 +33,6 @@ A minimal MV3 Chrome extension that detects Wistia embed metadata requests and l
 3. A floating button appears at the bottom-right: “Save Wistia Original”
 4. Click it to save `video.mp4`
 
-## Download
-
-![Download button](./dowbload.png)
 
 ## Files
 
